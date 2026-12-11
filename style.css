@@ -1,0 +1,258 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f3f7f4;
+    color: #263b2d;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #1e5631;
+}
+
+header p {
+    color: #7a8b7e;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.logo {
+    background: #dcefe1;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 28px;
+}
+
+.summary-card {
+    background: linear-gradient(135deg, #246b3b, #40945a);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(36, 107, 59, 0.15);
+}
+
+.summary-card p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.summary-card h2 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.summary-card span {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.expense-form,
+.expense-list {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.expense-form h2,
+.expense-list h2 {
+    font-size: 19px;
+    margin-bottom: 20px;
+    color: #254c31;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce5dd;
+    border-radius: 9px;
+    outline: none;
+    font-size: 13px;
+    background: #fbfdfb;
+}
+
+input:focus,
+select:focus {
+    border-color: #40945a;
+    box-shadow: 0 0 0 3px rgba(64, 148, 90, 0.1);
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.add-btn {
+    width: 100%;
+    background: #287542;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #1c5931;
+    transform: translateY(-2px);
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-header h2 {
+    margin-bottom: 15px;
+}
+
+#expenseCount {
+    font-size: 12px;
+    color: #6c8b73;
+    margin-bottom: 15px;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf1ed;
+    gap: 12px;
+}
+
+.expense-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.category-icon {
+    background: #e8f4eb;
+    padding: 11px;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.expense-info h3 {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.expense-info p {
+    font-size: 11px;
+    color: #87938a;
+    margin-top: 4px;
+}
+
+.expense-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.expense-amount {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.delete-btn {
+    background: #fff0ef;
+    color: #df4b43;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #ffdcda;
+}
+
+.empty-message {
+    text-align: center;
+    color: #9aa69c;
+    font-size: 13px;
+    padding: 25px 0;
+}
+
+footer {
+    text-align: center;
+    color: #91a095;
+    font-size: 12px;
+    padding: 10px;
+}
+
+@media (max-width: 550px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .summary-card h2 {
+        font-size: 32px;
+    }
+
+    .expense-form,
+    .expense-list {
+        padding: 18px;
+    }
+
+    .expense-item {
+        align-items: flex-start;
+    }
+
+    .expense-right {
+        gap: 7px;
+    }
+}
